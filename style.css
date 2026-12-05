@@ -1,0 +1,445 @@
+/* =========================================
+   ADITYA KUMAR - PERSONAL PORTFOLIO
+   DESIGN 03: PREMIUM BLUE GLOW
+   ========================================= */
+
+/* 1. GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* 2. ROOT COLORS */
+:root {
+    --bg-dark: #02040C;
+    --bg-navy: #07152E;
+    --titanium: #102744;
+    --royal-blue: #153B91;
+    --electric-blue: #087BFF;
+    --sky-blue: #65BAFF;
+    --cyan: #00E5FF;
+    --white: #F4F8FF;
+    --text-light: #B8C8DC;
+    --glass: rgba(16, 39, 68, 0.55);
+    --border: rgba(0, 229, 255, 0.25);
+}
+
+/* 3. UNIVERSAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background:
+        radial-gradient(circle at 15% 15%, rgba(8, 123, 255, 0.15), transparent 30%),
+        radial-gradient(circle at 85% 50%, rgba(0, 229, 255, 0.10), transparent 30%),
+        linear-gradient(135deg, var(--bg-dark), var(--bg-navy), var(--bg-dark));
+    color: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+/* 4. HEADINGS */
+h1, h2, h3, h4 {
+    color: var(--white);
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 4vw, 2.3rem);
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 1.3rem;
+    color: var(--sky-blue);
+}
+
+p {
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+a {
+    color: var(--cyan);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* 5. QUICK NAVIGATION */
+body > p:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    margin: 0 auto 35px;
+    max-width: 1100px;
+    background: rgba(7, 21, 46, 0.8);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(8, 123, 255, 0.12);
+}
+
+body > p:first-child a {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 15px;
+    border-radius: 10px;
+}
+
+body > p:first-child a:hover {
+    background: var(--electric-blue);
+    color: white;
+    box-shadow: 0 0 18px rgba(8, 123, 255, 0.5);
+}
+
+/* 6. MAIN INTRO HEADINGS */
+body > h1,
+body > h2 {
+    text-align: center;
+}
+
+/* 7. HERO SECTION */
+.hero {
+    max-width: 1150px;
+    min-height: 420px;
+    margin: 35px auto;
+    padding: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+    background: linear-gradient(
+        135deg,
+        rgba(16, 39, 68, 0.85),
+        rgba(7, 21, 46, 0.8)
+    );
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    box-shadow:
+        0 0 35px rgba(8, 123, 255, 0.12),
+        inset 0 0 25px rgba(0, 229, 255, 0.04);
+}
+
+/* 8. PROFILE IMAGE */
+.hero-image {
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+    padding: 7px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--cyan), var(--electric-blue), var(--royal-blue));
+    box-shadow:
+        0 0 20px rgba(0, 229, 255, 0.5),
+        0 0 50px rgba(8, 123, 255, 0.3);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--bg-navy);
+}
+
+/* 9. HERO CONTENT */
+.hero-content {
+    flex: 1;
+    min-width: 250px;
+}
+
+.hero-content .welcome {
+    display: inline-block;
+    color: var(--cyan);
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero-content a[text="Your Name"] {
+    display: block;
+    color: var(--white);
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 800;
+}
+
+.hero-content a[text="Your Profession"] {
+    display: block;
+    color: var(--sky-blue);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.hero-content .tagline {
+    color: var(--text-light);
+    font-size: 1.05rem;
+}
+
+/* 10. BUTTONS */
+.primary-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 8px 6px 8px 0;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    background: linear-gradient(135deg, var(--electric-blue), var(--royal-blue));
+    border: 1px solid rgba(101, 186, 255, 0.5);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(8, 123, 255, 0.2);
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+    background: linear-gradient(135deg, var(--cyan), var(--electric-blue));
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.45);
+    color: white;
+}
+
+/* 11. ALL CONTENT SECTIONS */
+section:not(.hero) {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.18),
+        inset 0 0 20px rgba(0, 229, 255, 0.025);
+    backdrop-filter: blur(12px);
+    transition: 0.3s ease;
+}
+
+section:not(.hero):hover {
+    border-color: rgba(0, 229, 255, 0.5);
+    box-shadow: 0 0 25px rgba(8, 123, 255, 0.12);
+}
+
+/* 12. SECTION HEADINGS */
+section:not(.hero) h2 {
+    color: var(--white);
+    padding-bottom: 12px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid rgba(0, 229, 255, 0.25);
+}
+
+section:not(.hero) h3 {
+    margin-top: 15px;
+}
+
+/* 13. LISTS */
+section ul,
+section ol {
+    padding-left: 25px;
+    color: var(--text-light);
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
+section li::marker {
+    color: var(--cyan);
+}
+
+/* 14. SKILLS AND PROJECT CARDS */
+#my-skills > div,
+#my-projects > div,
+#my-achievements > div,
+#my-certificate > div,
+#my-experience > div,
+#testimonials > div {
+    padding: 20px;
+    margin: 15px 0;
+    background: rgba(2, 4, 12, 0.45);
+    border: 1px solid rgba(101, 186, 255, 0.2);
+    border-radius: 16px;
+    transition: 0.3s ease;
+}
+
+#my-skills > div:hover,
+#my-projects > div:hover,
+#my-achievements > div:hover,
+#my-certificate > div:hover,
+#my-experience > div:hover,
+#testimonials > div:hover {
+    transform: translateY(-5px);
+    border-color: var(--cyan);
+    box-shadow: 0 0 22px rgba(0, 229, 255, 0.12);
+}
+
+/* 15. LINKS INSIDE SECTIONS */
+section a:not(.primary-btn) {
+    color: var(--sky-blue);
+    font-weight: 600;
+}
+
+section a:not(.primary-btn):hover {
+    color: var(--cyan);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+}
+
+/* 16. HERO BUTTON AREA */
+.hero-button {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* 17. CONTACT SECTION */
+#contact-me a {
+    overflow-wrap: anywhere;
+}
+
+#contact-me p {
+    margin-bottom: 12px;
+}
+
+/* 18. FOOTER */
+#footer {
+    max-width: 1100px;
+    margin: 35px auto 10px;
+    padding: 30px;
+    text-align: center;
+    background: linear-gradient(135deg, var(--bg-navy), var(--titanium));
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow: 0 0 25px rgba(8, 123, 255, 0.12);
+}
+
+#footer a {
+    display: inline-block;
+    margin: 5px 10px;
+    color: var(--sky-blue);
+}
+
+#footer a:hover {
+    color: var(--cyan);
+}
+
+/* 19. IMAGES */
+img {
+    max-width: 100%;
+}
+
+/* 20. SELECTION COLOR */
+::selection {
+    background: var(--cyan);
+    color: var(--bg-dark);
+}
+
+/* 21. SCROLLBAR */
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(var(--electric-blue), var(--cyan));
+    border-radius: 10px;
+}
+
+/* 22. TABLET RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .hero {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 210px;
+        height: 210px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    section:not(.hero) {
+        padding: 23px;
+    }
+
+    body > p:first-child {
+        gap: 5px;
+    }
+}
+
+/* 23. MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+    body {
+        padding: 9px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero {
+        padding: 25px 15px;
+        gap: 22px;
+        border-radius: 20px;
+    }
+
+    .hero-image {
+        width: 175px;
+        height: 175px;
+    }
+
+    .hero-content a[text="Your Profession"] {
+        font-size: 1.05rem;
+    }
+
+    .primary-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    section:not(.hero) {
+        padding: 19px 15px;
+        margin: 20px auto;
+        border-radius: 17px;
+    }
+
+    #footer {
+        padding: 22px 14px;
+    }
+}
+
+/* 24. REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
